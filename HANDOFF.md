@@ -1,6 +1,6 @@
 # HANDOFF — AmbiguityDesk
 
-**Status: LIVE (live mode)** — https://ambiguitydesk.pages.dev · repo `alfindigital/ambiguitydesk` · Pages project `ambiguitydesk` on account `b534…3eaf` · `CMC_API_KEY` secret set 2026-09-30.
+**Status: ARCHIVED DEMO (since 2026-12-29)** — https://alfin.is-a.dev/ambiguitydesk/ · repo `alfindigital/ambiguitydesk`, branch `gh-pages` (GitHub Pages) · 48 saved tickers, live search off. The Cloudflare Pages project was closed by the owner; the last live build is `dist/` on `main` at `aaa825c`.
 
 ## What exists
 

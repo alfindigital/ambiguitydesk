@@ -9,7 +9,7 @@ announcement post.
 
 - **Project name:** AmbiguityDesk
 - **Track:** Markets and Trading Tools
-- **Live demo:** https://ambiguitydesk.pages.dev
+- **Demo (archived, 48 saved tickers):** https://alfin.is-a.dev/ambiguitydesk/
 - **Public repo:** https://github.com/alfindigital/ambiguitydesk
 - **Video:** upload `video/out/ambiguitydesk-demo.mp4` (80 s, 1080p, English VO)
   to YouTube / Google Drive and paste the link.
@@ -73,7 +73,7 @@ replay-based verification and tests (42 passing).
 > age, farming flags, CEX rows separated out. Heuristic, not proof — the
 > evidence stays on the table.
 >
-> ambiguitydesk.pages.dev
+> https://alfin.is-a.dev/ambiguitydesk/
 
 ## Video script (recorded VO)
 
@@ -89,9 +89,9 @@ replay-based verification and tests (42 passing).
 
 ## Manual check before submit
 
-- [ ] https://ambiguitydesk.pages.dev/?q=pepe → BEST PICK card, explorer link
-- [ ] https://ambiguitydesk.pages.dev/?q=usdt → MULTI-CHAIN ASSET family card
-- [ ] https://ambiguitydesk.pages.dev/?q=ape → pick = ApeCoin (Ethereum),
+- [ ] https://alfin.is-a.dev/ambiguitydesk/?q=pepe → BEST PICK card, explorer link
+- [ ] https://alfin.is-a.dev/ambiguitydesk/?q=usdt → MULTI-CHAIN ASSET family card
+- [ ] https://alfin.is-a.dev/ambiguitydesk/?q=ape → pick = ApeCoin (Ethereum),
       Robinhood under "listed elsewhere"
-- [ ] https://ambiguitydesk.pages.dev/?q=pi → Pump Inu flagged possible-farming
+- [ ] https://alfin.is-a.dev/ambiguitydesk/?q=pi → Pump Inu flagged possible-farming
 - [ ] dark/light toggle works; `?` modal opens; GitHub icon top-right

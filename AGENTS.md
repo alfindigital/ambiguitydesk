@@ -35,8 +35,10 @@ vs computed vs interpretation are never mixed**. Missing data renders as
 node tools/test-resolve.mjs     # 26 assertions, offline
 node tools/build-dist.js        # whitelist → dist/
 wrangler pages dev dist         # click through: pepe, moodeng, unknown, mobile
-wrangler pages deploy dist --project-name ambiguitydesk
 ```
 
-Prod: https://ambiguitydesk.pages.dev · Set `CMC_API_KEY` Pages secret to flip
-replay → live.
+Public site (archive since 2026-12-29): https://alfin.is-a.dev/ambiguitydesk/ on
+GitHub Pages, branch `gh-pages`: 48 saved tickers, no live search, no server.
+The Cloudflare Pages project `ambiguitydesk` was closed that day (owner's call),
+so `functions/` no longer runs anywhere. To go live again: create the Pages
+project, set `CMC_API_KEY`, deploy `dist/`.

@@ -6,7 +6,7 @@ Type a ticker, get every observed candidate wearing it across the chains
 CoinMarketCap DEX tracks, plus the deployment best supported by the evidence -
 labeled honestly as a heuristic, never as proof.
 
-**Try it: https://ambiguitydesk.pages.dev**
+**Try it: https://alfin.is-a.dev/ambiguitydesk/**
 
 Sibling project of Verdex (same evidence discipline, same "Evidence Desk"
 visual language). Built on the **CoinMarketCap DEX API** for the Build with
